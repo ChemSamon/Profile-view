@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+.parent {
+    background-color: rgba(0, 0, 0, 0.439);
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(7, 1fr);
+    gap: 8px;
+}
+    
+.div1 {
+    background-color: bisque;
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+}
+
+.div4 {
+    background-color: aqua;
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 5;
+}
+
+.div5 {
+    grid-column: span 4 / span 4;
+    grid-row: span 4 / span 4;
+    grid-column-start: 3;
+    grid-row-start: 1;
+}
+
+.div6 {
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 5;
+}
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <div class="div1">1</div>
+    <div class="div4">4sfsdfsafsf
+        sfsdf <br>sdfsfsdfsf <br>sfasdf
+    </div>
+    <div class="div5">5</div>
+    <div class="div6">6</div>
+</div>
+</body>
+</html>
